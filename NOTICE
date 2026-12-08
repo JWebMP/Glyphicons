@@ -1,0 +1,10 @@
+JWebMP glyph-icons
+Copyright (c) JWebMP contributors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This plugin declares the following third-party libraries as npm dependencies. They are
+downloaded by the application build and are not redistributed in this artifact; each remains
+under its own licence.
+
+  glyphicons-only-bootstrap - MIT - https://github.com/ohpyupi/glyphicons-only-bootstrap
