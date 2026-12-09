@@ -33,6 +33,11 @@
             <artifactId>typescript-client</artifactId>
         </dependency>
         <dependency>
+            <groupId>com.jwebmp.core</groupId>
+            <artifactId>testlib</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
             <groupId>org.junit.jupiter</groupId>
             <artifactId>junit-jupiter</artifactId>
             <scope>test</scope>
