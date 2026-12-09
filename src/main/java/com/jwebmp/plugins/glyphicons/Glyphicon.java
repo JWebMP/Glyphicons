@@ -19,22 +19,38 @@ public class Glyphicon<J extends Glyphicon<J>> extends Span<IComponentHierarchyB
         implements IIcon<IComponentHierarchyBase<?, ?>, J> {
     private Glyphicons icon;
 
+    /**
+     * Creates a glyphicon span.
+     *
+     * @param icon the icon to display; when null no icon class is rendered until one is set with {@link #setIcon(Glyphicons)}
+     */
     public Glyphicon(Glyphicons icon) {
         this.icon = icon;
     }
 
     @Override
     public void preConfigure() {
-        if (!isConfigured()) {
+        if (!isConfigured() && icon != null) {
             addClass(icon.toString());
         }
         super.preConfigure();
     }
 
+    /**
+     * The icon currently assigned to this component.
+     *
+     * @return the icon, or null when none is assigned
+     */
     public Glyphicons getIcon() {
         return icon;
     }
 
+    /**
+     * Sets the icon to display.
+     *
+     * @param icon the icon
+     * @return this component, for fluent calls
+     */
     @SuppressWarnings("unchecked")
     public J setIcon(Glyphicons icon) {
         this.icon = icon;
@@ -43,7 +59,7 @@ public class Glyphicon<J extends Glyphicon<J>> extends Span<IComponentHierarchyB
 
     @Override
     public String getClassName() {
-        return icon.toString();
+        return icon == null ? null : icon.toString();
     }
 
     @Override

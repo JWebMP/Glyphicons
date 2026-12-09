@@ -269,10 +269,15 @@ public enum Glyphicons {
 
     Glyphicons() {}
 
+    /**
+     * The Bootstrap 3 class pair for this icon, for example {@code glyphicon glyphicon-star-empty}.
+     *
+     * @return the css classes, without leading or trailing whitespace
+     */
     @JsonValue
     @Override
     public String toString() {
         return "glyphicon glyphicon-"
-                + name().toLowerCase().replaceAll(STRING_DOLLAR, STRING_SPACE).replace(CHAR_UNDERSCORE, CHAR_DASH);
+                + name().toLowerCase().replaceAll(STRING_DOLLAR_ESCAPED, STRING_EMPTY).replace(CHAR_UNDERSCORE, CHAR_DASH);
     }
 }
