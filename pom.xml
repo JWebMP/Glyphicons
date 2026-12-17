@@ -50,7 +50,7 @@
     <build>
         <plugins>
             <plugin>
-                <groupId>guiced.net.maven</groupId>
+                <groupId>com.guicedee.maven</groupId>
                 <artifactId>flatten-maven-plugin</artifactId>
             </plugin>
             <plugin>
